@@ -31,7 +31,7 @@ class HomeController extends Controller
             ];
 
             Mail::to($lead->email)->send(new LeadMail());
-            Mail::to('albuquerque0127@gmail.com')->send(new AdmMail($dados));
+            Mail::to('alexandre@animalleestudio.com.br')->send(new AdmMail($dados));
 
             return redirect('/')->with('msg', 'Seus dados foram enviados, logo entraremos em contato.');
 
